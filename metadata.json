@@ -1,0 +1,6 @@
+{
+  "name": "Folio — Quick Note Workspace",
+  "description": "A clean single-page quick note application backed by Python and SQLite for writing, saving, searching, and organizing notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
